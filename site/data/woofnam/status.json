@@ -1,11 +1,11 @@
 {
   "model": "WOOF-NAM estimate",
-  "cycle": "18Z Dec 16, 2026",
-  "cycleUtc": "20261216T18:00:00Z",
-  "updatedAt": "2026-12-16T22:39:03.305877+00:00",
+  "cycle": "00Z Dec 17, 2026",
+  "cycleUtc": "20261217T00:00:00Z",
+  "updatedAt": "2026-12-17T08:48:53.903510+00:00",
   "forecastThroughHour": 60,
   "provider": "Recast WOOF-NAM 12 km GRIB2",
-  "baseUrl": "https://woof-nam.recastsystems.com/woof-nam/12km/20261216/18z/",
+  "baseUrl": "https://woof-nam.recastsystems.com/woof-nam/12km/20261217/00z/",
   "stationCodes": [
     "ALB",
     "BTV",
@@ -15,5 +15,5 @@
   "sourceNote": "Independent NAM-style model run. Uses NAM grid and physics but starts from GFS analysis; it is not the retired operational NAM forecast and is not an official NWS product.",
   "sameMethodNote": "Temperature-layer averages, 35 mb wind estimates, and single-level humidity choices use the same reconstruction choices as the RRFS pilot. VVV is less exact here because 700-mb specific humidity is estimated from the available RH and temperature rather than read directly.",
   "selectedMessageCount": 413,
-  "selectedMessagesSha256": "c4b13aafde31f967a78e22ca67f3063b4c242e3890e279b20337b0ead73e6529"
+  "selectedMessagesSha256": "d812115ac4b179c69e2854e3ddff9e1839969e57d578a9910aa0e6a5b0ed5f94"
 }
