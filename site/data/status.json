@@ -1,8 +1,8 @@
 {
   "model": "RRFS estimate",
-  "cycle": "06Z Dec 27, 2026",
-  "cycleUtc": "20261227T06:00:00Z",
-  "updatedAt": "2026-12-27T09:40:01.165559+00:00",
+  "cycle": "12Z Dec 27, 2026",
+  "cycleUtc": "20261227T12:00:00Z",
+  "updatedAt": "2026-12-27T16:16:29.709247+00:00",
   "forecastThroughHour": 60,
   "rrfsAvailableThroughHour": 84,
   "note": "Experimental RRFS estimate, not an official NWS bulletin. T1, T3, and T5 use estimated averages across their FOUS layers. Other fields are approximate, especially humidity and vertical motion."
